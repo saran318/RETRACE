@@ -1,0 +1,32 @@
+{
+  ".kanso/todos/todo-list.md": {
+    "mtime": 1798106553.7768552,
+    "seen": 1798107000.4061146,
+    "ast_hash": "53ffa2fcae3a5575bb99d7447265191c",
+    "semantic_hash": "53ffa2fcae3a5575bb99d7447265191c"
+  },
+  "AGENTS.md": {
+    "mtime": 1798106784.0107658,
+    "seen": 1798107000.4061239,
+    "ast_hash": "29a5647e52950303f566b7474e6467e6",
+    "semantic_hash": "29a5647e52950303f566b7474e6467e6"
+  },
+  "ARCHITECTURE.md": {
+    "mtime": 1798095417.5981493,
+    "seen": 1798107000.406129,
+    "ast_hash": "d96d02dd4b1d4b2b292619ed822e7a68",
+    "semantic_hash": "d96d02dd4b1d4b2b292619ed822e7a68"
+  },
+  "PROJECT.md": {
+    "mtime": 1798095407.9184818,
+    "seen": 1798107000.406132,
+    "ast_hash": "68947437412f62d25272e3ed6217ca54",
+    "semantic_hash": "68947437412f62d25272e3ed6217ca54"
+  },
+  "ROADMAP.md": {
+    "mtime": 1798095425.7556057,
+    "seen": 1798107000.406135,
+    "ast_hash": "86b287a9ce77483b19930c2580d30f82",
+    "semantic_hash": "86b287a9ce77483b19930c2580d30f82"
+  }
+}
